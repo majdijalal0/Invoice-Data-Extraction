@@ -1,0 +1,51 @@
+# vcs / editor
+.git
+.gitignore
+.github
+
+# python noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# caches
+.cache/
+**/__pycache__/
+
+# training artifacts
+data/
+checkpoints/
+experiments/
+results/
+
+# training-only code and dev deps
+src/train.py
+src/data.py
+evaluation/
+requirements-dev.txt
+diagnose_out*.txt
+checking.py
+
+# id lists / mapping produced during dev
+old_val_ids.txt
+test_ids.txt
+val_ids.txt
+val93.txt
+image_mapping.csv
+
+# sample invoices — exclude the big folders, keep a couple samples if you want them in the image
+invoices/images/*
+invoices/gold/*
+
+# docs / notebooks
+*.md
+!README.md
+*.ipynb
+
+# models: exclude everything except the one you ship
+models/*
+!models/best-512
+!models/best-512/**

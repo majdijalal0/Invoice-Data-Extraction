@@ -1,10 +1,10 @@
-# Python environments
-.venv/
-venv/
+
+# Python
 __pycache__/
 *.py[cod]
-
-# Environment variables
+*.pyo
+.venv/
+venv/
 .env
 .env.*
 !.env.example
@@ -12,22 +12,43 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Datasets and processed data
-data/
+# Hugging Face and ML caches
+.cache/
+**/.cache/
+wandb/
+mlruns/
 
-# Manual review images
-manual_review_images/
+# Model checkpoints and large artifacts
+# Track the final inference model separately using Git LFS
+# or download it from Hugging Face.
+**/checkpoint-*/
+**/runs/
 
-# Model weights and checkpoints
-models/
-checkpoints/
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
 
-# Generated results
-results/
+# Generated files
+*.log
+*.tmp
+outputs/
+temp/
+*.xlsx
 
-# Generated audit files
-total_audit_candidates.csv
-total_audit_documents.csv
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
-#Testing file
-scratch_rest.py
+# Docker
+*.tar
+*.tar.gz
+
+
+*.pyc
+frontend/dist/
+frontend/.vite/
+*.local

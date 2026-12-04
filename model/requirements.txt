@@ -1,0 +1,7 @@
+transformers==4.57.1
+pytesseract==0.3.13
+Pillow==13.0.0 
+numpy==2.5.5
+PyYAML>=6,<7
+pymupdf>=1.24
+openpyxl>=3.1

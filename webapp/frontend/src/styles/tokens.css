@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+
+  /* Surfaces and ink */
+  --paper: #f6f3ec;
+  --paper-raised: #fbf9f4;
+  --paper-sunken: #efeae0;
+  --ink: #25251f;
+  --ink-muted: #716f67;
+  --ink-inverse: #fbf9f4;
+  --rule: #d8d2c6;
+  --rule-strong: #b9b1a2;
+
+  /* Accents and states */
+  --accent: #b54432;
+  --accent-soft: #f1dcd5;
+  --success: #356b59;
+  --danger: #9d382e;
+  --warning-surface: #fbf0d2;
+  --warning-rule: #d8b25e;
+
+  /* Field overlay palette */
+  --field-company: #087f78;
+  --field-date: #a56a00;
+  --field-address: #5865a8;
+  --field-total: #b34d37;
+
+  /* Typography */
+  --type-display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --type-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Spacing rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Layout and motion */
+  --content-max: 80rem;
+  --measure: 68ch;
+  --transition-fast: 120ms;
+  --transition-base: 180ms;
+}

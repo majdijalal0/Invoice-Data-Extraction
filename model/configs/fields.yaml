@@ -1,0 +1,7 @@
+# Integer IDs → label names
+id2label:
+  0: COMPANY
+  1: DATE
+  2: ADDRESS
+  3: TOTAL
+  4: O

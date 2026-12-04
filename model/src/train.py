@@ -42,19 +42,19 @@ def main():
     output_dir=OUTPUT_DIR,
     num_train_epochs=10,
 
-    per_device_train_batch_size=8,
-    gradient_accumulation_steps=1,
-    per_device_eval_batch_size=16,
+    per_device_train_batch_size=8, #8 invoices at a time
+    gradient_accumulation_steps=1, #This controls how many batches we process before updating the model's weights.
+    per_device_eval_batch_size=16, #16 invoices in evaluation at a time
     fp16=torch.cuda.is_available(),
     learning_rate=3e-5,
-    warmup_steps=0.1,
-    weight_decay=0.01,
+    warmup_steps=0.1, #10 of training steps used for warmup , where we gradually increase the LR
+    weight_decay=0.01, #penalty to avoid overfitting
 
-    eval_strategy="epoch",
-    save_strategy="epoch",
-    save_total_limit=2,
-    load_best_model_at_end=True,
-    metric_for_best_model="f1",
+    eval_strategy="epoch", #evaluation at the end of every epoch
+    save_strategy="epoch", #save the model checkpoint after every epoch
+    save_total_limit=2, #only keep the last two checkpoints
+    load_best_model_at_end=True, #we use the checkpoint of the model that scored best on evaluation
+    metric_for_best_model="f1", 
 
     logging_steps=20,
 
